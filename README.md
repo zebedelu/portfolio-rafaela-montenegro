@@ -1,8 +1,9 @@
-# Rafaela Montenegro · Portfólio
+# Teste de skills — portfólios
 
-Três direções de portfólio em HTML, CSS e JS puros.
+Persona: Rafaela Montenegro  
+Agente: DeepSeek V4.1 Flash 1214 + OpenCode
 
 - Hub: https://zebedelu.github.io/portfolio-rafaela-montenegro/
-- frontend-design: https://zebedelu.github.io/portfolio-rafaela-montenegro/frontend-design/
-- unslop: https://zebedelu.github.io/portfolio-rafaela-montenegro/unslop/
-- ui-ux-pro-max: https://zebedelu.github.io/portfolio-rafaela-montenegro/ui-ux-pro-max/
+- `frontend-design`: https://zebedelu.github.io/portfolio-rafaela-montenegro/frontend-design/
+- `unslop`: https://zebedelu.github.io/portfolio-rafaela-montenegro/unslop/
+- `ui-ux-pro-max`: https://zebedelu.github.io/portfolio-rafaela-montenegro/ui-ux-pro-max/
