@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafaela Montenegro · Três direções de portfólio</title>
+  <meta name="description" content="Três direções visuais para o portfólio de Rafaela Montenegro, designer de interfaces e desenvolvedora criativa no Recife.">
+  <meta name="theme-color" content="#F2EBDD">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2FD6'/%3E%3Cpath d='M14 45V19h12c8 0 12 4 12 10 0 4-2 7-6 9l8 7h-9l-6-6h-4v6h-7Zm7-12h5c3 0 5-1.5 5-4s-2-4-5-4h-5v8Z' fill='%23F2EBDD'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --paper: #F2EBDD;
+      --ink: #12151C;
+      --muted: #5B6068;
+      --line: rgba(18, 21, 28, .16);
+      --cobalt: #0B2FD6;
+      --mango: #FFB20A;
+      --goiaba: #FF7890;
+      --coral: #F04A28;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --mono: "Cascadia Code", Consolas, "Courier New", monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+
+    .wrap {
+      width: min(1240px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-block: 28px;
+      border-bottom: 1px solid var(--line);
+      font-size: 13px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: .02em;
+      text-transform: none;
+      font-size: 15px;
+    }
+
+    .brand__mark {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--cobalt);
+      color: var(--paper);
+      font: 700 13px/1 var(--mono);
+      letter-spacing: -.04em;
+    }
+
+    .top__note { color: var(--muted); }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(240px, .65fr);
+      gap: clamp(32px, 6vw, 96px);
+      align-items: end;
+      padding-block: clamp(64px, 10vw, 128px) clamp(48px, 7vw, 88px);
+    }
+
+    .eyebrow {
+      margin: 0 0 22px;
+      color: var(--coral);
+      font: 500 12px/1.4 var(--mono);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 12ch;
+      margin: 0;
+      font-size: clamp(44px, 7.2vw, 100px);
+      line-height: .94;
+      letter-spacing: -.055em;
+      font-weight: 700;
+      text-wrap: balance;
+    }
+
+    h1 em {
+      font-family: var(--serif);
+      font-weight: 400;
+      color: var(--cobalt);
+    }
+
+    .intro__aside p {
+      margin: 0;
+      color: #3E434B;
+      font-size: clamp(16px, 1.35vw, 19px);
+      line-height: 1.55;
+      text-wrap: pretty;
+    }
+
+    .intro__aside p + p {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #FAF6EC;
+      text-decoration: none;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 36px rgba(18, 21, 28, .13);
+    }
+
+    .card:focus-visible {
+      outline: 3px solid var(--cobalt);
+      outline-offset: 4px;
+    }
+
+    .card__art {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .card__body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 24px 24px 26px;
+    }
+
+    .card__meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font: 500 11px/1.4 var(--mono);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .card__meta span:last-child { color: var(--ink); }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 2.5vw, 36px);
+      line-height: 1.02;
+      letter-spacing: -.045em;
+    }
+
+    .card p {
+      margin: 0 0 28px;
+      color: #4B5058;
+      font-size: 15px;
+      line-height: 1.55;
+      text-wrap: pretty;
+    }
+
+    .card__link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .card__arrow {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 16px;
+      transition: transform .25s ease;
+    }
+
+    .card:hover .card__arrow { transform: rotate(45deg); }
+
+    /* Art 1: Sol das cinco */
+    .art-sun {
+      display: grid;
+      place-items: center;
+      background: var(--mango);
+      color: var(--cobalt);
+    }
+
+    .art-sun__letter {
+      position: absolute;
+      left: 8%;
+      bottom: -12%;
+      font-size: clamp(170px, 22vw, 290px);
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: -.09em;
+    }
+
+    .art-sun__disc {
+      position: absolute;
+      top: 14%;
+      right: 10%;
+      width: 36%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--goiaba);
+      box-shadow: 0 0 0 12px rgba(255, 120, 144, .28);
+    }
+
+    .art-sun__disc::after {
+      content: "";
+      position: absolute;
+      inset: 26%;
+      background: var(--cobalt);
+      clip-path: polygon(50% 0, 61% 38%, 100% 50%, 61% 62%, 50% 100%, 39% 62%, 0 50%, 39% 38%);
+    }
+
+    /* Art 2: Painel da maré */
+    .art-tiles {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      gap: 7px;
+      padding: 20px;
+      background: #F4EEE0;
+    }
+
+    .tile {
+      display: grid;
+      place-items: center;
+      background: var(--cobalt);
+      color: var(--paper);
+    }
+
+    .tile--coral { background: var(--coral); }
+    .tile--ink { background: var(--ink); color: var(--mango); }
+
+    .tile svg { width: 58%; height: 58%; }
+
+    /* Art 3: Editorial tropical */
+    .art-editorial {
+      background: #F7F2E6;
+      color: var(--ink);
+    }
+
+    .art-editorial__band {
+      position: absolute;
+      inset: 0 0 0 62%;
+      background: var(--coral);
+    }
+
+    .art-editorial__name {
+      position: absolute;
+      left: 7%;
+      top: 14%;
+      font-size: clamp(28px, 3vw, 44px);
+      line-height: .92;
+      font-weight: 800;
+      letter-spacing: -.06em;
+    }
+
+    .art-editorial__name em {
+      display: block;
+      margin-left: 18%;
+      color: var(--coral);
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.18em;
+      letter-spacing: -.04em;
+    }
+
+    .art-editorial__sun {
+      position: absolute;
+      right: 10%;
+      bottom: 14%;
+      width: 22%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--mango);
+      border: 2px solid var(--ink);
+    }
+
+    .art-editorial__sun::after {
+      content: "";
+      position: absolute;
+      inset: 28%;
+      background: var(--ink);
+      clip-path: polygon(50% 0, 61% 38%, 100% 50%, 61% 62%, 50% 100%, 39% 62%, 0 50%, 39% 38%);
+    }
+
+    .art-editorial__stamp {
+      position: absolute;
+      right: 8%;
+      top: 12%;
+      color: var(--paper);
+      font: 500 10px/1.35 var(--mono);
+      letter-spacing: .1em;
+      text-align: right;
+      text-transform: uppercase;
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      margin-top: 64px;
+      padding-block: 24px 32px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font: 500 11px/1.5 var(--mono);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 900px) {
+      .intro { grid-template-columns: 1fr; }
+      .intro__aside { max-width: 52ch; }
+      .projects { grid-template-columns: 1fr; }
+      .card { display: grid; grid-template-columns: .85fr 1.15fr; }
+      .card__art { height: 100%; aspect-ratio: auto; min-height: 300px; border-right: 1px solid var(--line); border-bottom: 0; }
+    }
+
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 32px, 1240px); }
+      .top { padding-block: 20px; }
+      .top__note { display: none; }
+      h1 { font-size: clamp(42px, 13vw, 64px); }
+      .card { display: flex; }
+      .card__art { aspect-ratio: 4 / 3; min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .foot { flex-direction: column; gap: 8px; margin-top: 44px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card, .card__arrow { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./" aria-label="Rafaela Montenegro, início">
+        <span class="brand__mark" aria-hidden="true">RM</span>
+        <span>Rafaela Montenegro</span>
+      </a>
+      <span class="top__note">Portfólio · Recife, PE · 2026</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="titulo">
+        <div>
+          <p class="eyebrow">Três direções, um portfólio</p>
+          <h1 id="titulo">O mesmo trabalho em <em>três</em> leituras.</h1>
+        </div>
+        <div class="intro__aside">
+          <p>Rafaela Montenegro é designer de interfaces e desenvolvedora criativa independente no Recife, com trabalho voltado a instituições culturais e marcas independentes.</p>
+          <p>Cada versão parte dos mesmos projetos — Farol, Mercado Sul e Ateliê Aurora — e propõe uma identidade visual própria.</p>
+        </div>
+      </section>
+
+      <section class="projects" aria-label="Versões do portfólio">
+        <a class="card" href="./frontend-design/">
+          <div class="card__art art-sun" aria-hidden="true">
+            <span class="art-sun__disc"></span>
+            <span class="art-sun__letter">R</span>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span>01 · frontend-design</span><span>Sol das cinco</span></div>
+            <h2>Sol das cinco</h2>
+            <p>Manga, cobalto e goiaba, tipografia gigante e pôsteres autorais para cada projeto.</p>
+            <span class="card__link">Abrir portfólio <span class="card__arrow" aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <a class="card" href="./unslop/">
+          <div class="card__art art-tiles" aria-hidden="true">
+            <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8c3-4 6 4 9 0s6 4 9 0M3 16c3-4 6 4 9 0s6 4 9 0"/></svg></span>
+            <span class="tile tile--ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span>
+            <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 17h5v-5h5V7h8"/></svg></span>
+            <span class="tile tile--coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3 21 12 12 21 3 12Z"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/></svg></span>
+            <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/><circle cx="12" cy="12" r="3.5" fill="var(--cobalt)" stroke="currentColor"/></svg></span>
+            <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 19 12 4l8 15M8 13h8"/></svg></span>
+            <span class="tile tile--ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7c4 0 4 5 8 5s4-5 8-5M4 17c4 0 4-5 8-5s4 5 8 5"/></svg></span>
+            <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><circle cx="17" cy="17" r="3.5" fill="currentColor"/></svg></span>
+            <span class="tile tile--coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 15c4-8 6 2 10-4s4 2 6-2M4 9c4-8 6 2 10-4s4 2 6-2"/></svg></span>
+            <span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21V11M7 15c-3 0-5-2-5-5 3 0 5 2 5 5ZM17 15c3 0 5-2 5-5-3 0-5 2-5 5ZM12 11c0-4 2-7 5-8 0 4-2 7-5 8ZM12 11c0-4-2-7-5-8 0 4 2 7 5 8Z"/></svg></span>
+            <span class="tile tile--ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6h6v5h6v7h6"/></svg></span>
+            <span class="tile tile--coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 4 20 12 12 20 4 12Z"/><path d="M12 8v8M8 12h8"/></svg></span>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span>02 · unslop</span><span>Painel da maré</span></div>
+            <h2>Painel da maré</h2>
+            <p>Cobalto, papel quente e azulejos generativos inspirados no Recife Antigo.</p>
+            <span class="card__link">Abrir portfólio <span class="card__arrow" aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <a class="card" href="./ui-ux-pro-max/">
+          <div class="card__art art-editorial" aria-hidden="true">
+            <span class="art-editorial__band"></span>
+            <span class="art-editorial__stamp">Portfólio<br>2026</span>
+            <span class="art-editorial__name">Rafaela<em>Montenegro</em></span>
+            <span class="art-editorial__sun"></span>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span>03 · ui-ux-pro-max</span><span>Editorial tropical</span></div>
+            <h2>Editorial tropical</h2>
+            <p>Papel quente, azul-noite e coral, com tipografia editorial e imagens ilustradas.</p>
+            <span class="card__link">Abrir portfólio <span class="card__arrow" aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>Rafaela Montenegro · Design de interfaces e desenvolvimento criativo</span>
+      <span>Recife, PE · 2026</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafaela Montenegro — Design de interfaces e desenvolvimento criativo</title>
+  <meta name="description" content="Rafaela Montenegro é designer de interfaces e desenvolvedora criativa no Recife. Direção de arte digital, design de produto e front-end criativo para instituições culturais e marcas independentes.">
+  <meta name="theme-color" content="#FFB627">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Rafaela Montenegro — Design de interfaces e desenvolvimento criativo">
+  <meta property="og:description" content="Interfaces com identidade própria para instituições culturais e marcas independentes. Do Recife para onde a tela alcançar.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Para publicar: troque "oi@rafaelamontenegro.com.br" pelo e-mail real em todo o arquivo. -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg class="svg-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-star" viewBox="0 0 48 48">
+        <path d="M24 0c1.8 13.4 10.6 22.2 24 24-13.4 1.8-22.2 10.6-24 24C22.2 34.6 13.4 25.8 0 24 13.4 22.2 22.2 13.4 24 0Z"/>
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4v15m0 0-6.5-6.5M12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24">
+        <path d="M12 20V5m0 0L5.5 11.5M12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8.5" y="8.5" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M15.5 5.5A2 2 0 0 0 13.5 4h-7a2.5 2.5 0 0 0-2.5 2.5v7a2 2 0 0 0 1.5 1.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Rafaela Montenegro, início">
+      <svg class="brand__star" aria-hidden="true"><use href="#i-star"/></svg>
+      <span class="brand__full">Rafaela Montenegro</span>
+      <span class="brand__short" aria-hidden="true">RM</span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="#projetos">Projetos</a>
+      <a class="nav__link" href="#sobre">Sobre</a>
+      <a class="nav__cta" href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__sun-wrap">
+          <svg class="sun" viewBox="0 0 400 400" role="img" aria-label="Sol rosa estilizado com uma estrela azul no centro">
+            <g class="sun__rays" fill="var(--goiaba-escura)">
+              <path d="M200 6 214 56h-28z" transform="rotate(0 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(30 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(60 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(90 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(120 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(150 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(180 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(210 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(240 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(270 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(300 200 200)"/>
+              <path d="M200 6 214 56h-28z" transform="rotate(330 200 200)"/>
+            </g>
+            <circle cx="200" cy="200" r="138" fill="var(--goiaba)"/>
+            <circle cx="200" cy="200" r="110" fill="none" stroke="var(--tinta)" stroke-width="3.5" stroke-dasharray="1 14" stroke-linecap="round" opacity=".65"/>
+            <path d="M200 126c7.6 46.4 27.6 66.4 74 74-46.4 7.6-66.4 27.6-74 74-7.6-46.4-27.6-66.4-74-74 46.4-7.6 66.4-27.6 74-74Z" fill="var(--cobalto)"/>
+          </svg>
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__line hero__line--first"><span class="hero__line-in">Rafaela</span></span>
+          <span class="hero__line hero__line--second"><span class="hero__line-in">Montenegro</span></span>
+        </h1>
+
+        <div class="hero__bottom">
+          <div class="hero__intro">
+            <p class="hero__lead">Design de interfaces e desenvolvimento criativo para instituições culturais e marcas independentes. Do Recife para onde a tela alcançar.</p>
+            <a class="btn btn--ink" href="#projetos">
+              <span>Ver projetos</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+            </a>
+          </div>
+          <div class="hero__aside">
+            <p class="hero__aside-title">O que eu faço</p>
+            <ul class="hero__list">
+              <li>Direção de arte digital</li>
+              <li>Design de produto</li>
+              <li>Front-end criativo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="projects" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="wrap">
+        <div class="projects__head">
+          <h2 class="section-title" id="projetos-titulo">Projetos</h2>
+          <p class="projects__lead">Três trabalhos com identidade própria, feitos do primeiro rascunho ao código no ar. Abra um pôster para ler o estudo de caso.</p>
+        </div>
+
+        <!-- Farol -->
+        <article class="project" aria-labelledby="farol-titulo">
+          <button class="poster poster--farol project__art" type="button" data-open="farol">
+            <span class="sr-only">Farol. Abrir estudo de caso.</span>
+            <span class="farol__glow" aria-hidden="true"></span>
+            <span class="farol__beam" aria-hidden="true"></span>
+            <span class="farol__top" aria-hidden="true">
+              <span class="farol__brand">Farol</span>
+              <span class="farol__meta">Centro cultural · Recife</span>
+            </span>
+            <span class="farol__disc" aria-hidden="true"><span class="farol__spark"></span></span>
+            <span class="farol__headline" aria-hidden="true">A cultura<br>faz <em>sinal.</em></span>
+            <span class="farol__bottom" aria-hidden="true">
+              <span class="farol__tag">Programação aberta</span>
+              <span class="farol__more">Exposições, música e cinema</span>
+            </span>
+          </button>
+
+          <div class="project__info">
+            <p class="project__kicker"><span class="project__dot project__dot--farol" aria-hidden="true"></span>Instituição cultural</p>
+            <h3 class="project__title" id="farol-titulo">Farol</h3>
+            <p class="project__summary">Um centro cultural do Recife ganhou um lugar na tela à altura da sua programação: exposições, shows, visitas e acervo em uma navegação que convida a entrar e ficar.</p>
+            <p class="project__role"><strong>O que fiz:</strong> direção de arte, design de interface e front-end criativo.</p>
+            <button class="text-link" type="button" data-open="farol">Ler estudo de caso <span class="text-link__line" aria-hidden="true"></span></button>
+          </div>
+        </article>
+
+        <!-- Mercado Sul -->
+        <article class="project project--reverse" aria-labelledby="mercado-titulo">
+          <button class="poster poster--mercado project__art" type="button" data-open="mercado">
+            <span class="sr-only">Mercado Sul. Abrir estudo de caso.</span>
+            <svg class="mercado__awning" viewBox="0 0 768 58" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <pattern id="awning-stripes" width="96" height="58" patternUnits="userSpaceOnUse">
+                  <rect width="48" height="58" fill="#FFB627"/>
+                  <rect x="48" width="48" height="58" fill="#FFF6E6"/>
+                </pattern>
+              </defs>
+              <path d="M0,0 H768 V34 Q744,58 720,34 Q696,58 672,34 Q648,58 624,34 Q600,58 576,34 Q552,58 528,34 Q504,58 480,34 Q456,58 432,34 Q408,58 384,34 Q360,58 336,34 Q312,58 288,34 Q264,58 240,34 Q216,58 192,34 Q168,58 144,34 Q120,58 96,34 Q72,58 48,34 Q24,58 0,34 Z" fill="url(#awning-stripes)"/>
+            </svg>
+            <span class="mercado__disc" aria-hidden="true"></span>
+            <span class="mercado__top" aria-hidden="true">
+              <span class="mercado__brand">Mercado Sul</span>
+              <span class="mercado__meta">Feira de produtores</span>
+            </span>
+            <span class="mercado__headline" aria-hidden="true">Tem coisa<br><em>boa</em><br><em>pertinho</em><br>de você.</span>
+            <span class="mercado__tag mercado__tag--when" aria-hidden="true">
+              <span class="mercado__tag-label">Toda quinta</span>
+              <span class="mercado__tag-value">16h às 22h</span>
+            </span>
+            <span class="mercado__tag mercado__tag--free" aria-hidden="true">
+              <span class="mercado__tag-label">Sempre</span>
+              <span class="mercado__tag-value">É grátis</span>
+            </span>
+            <span class="mercado__bottom" aria-hidden="true">
+              <span>Comida, artesanato e moda feitos no Recife.</span>
+              <svg class="mercado__star"><use href="#i-star"/></svg>
+            </span>
+          </button>
+
+          <div class="project__info">
+            <p class="project__kicker"><span class="project__dot project__dot--mercado" aria-hidden="true"></span>Economia criativa</p>
+            <h3 class="project__title" id="mercado-titulo">Mercado Sul</h3>
+            <p class="project__summary">Identidade e plataforma para uma feira de produtores independentes do Recife. Do letreiro à vitrine digital, tudo pensado para caber na mão de quem compra e de quem vende.</p>
+            <p class="project__role"><strong>O que fiz:</strong> identidade visual, design de produto e front-end criativo.</p>
+            <button class="text-link" type="button" data-open="mercado">Ler estudo de caso <span class="text-link__line" aria-hidden="true"></span></button>
+          </div>
+        </article>
+
+        <!-- Ateliê Aurora -->
+        <article class="project" aria-labelledby="aurora-titulo">
+          <button class="poster poster--aurora project__art" type="button" data-open="aurora">
+            <span class="sr-only">Ateliê Aurora. Abrir estudo de caso.</span>
+            <span class="aurora__glow" aria-hidden="true"></span>
+            <span class="aurora__top" aria-hidden="true">
+              <span class="aurora__brand">Ateliê Aurora</span>
+              <span class="aurora__meta">Cerâmica autoral</span>
+            </span>
+            <svg class="aurora__scene" viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <g class="aurora__sun">
+                <circle cx="565" cy="190" r="160" fill="none" stroke="#FFD166" stroke-width="4" stroke-dasharray="2 15" stroke-linecap="round"/>
+                <circle cx="565" cy="190" r="128" fill="#FF6B57"/>
+              </g>
+              <path d="M0 328 C110 302 200 346 320 328 C440 310 520 342 640 320 C700 309 760 318 800 308 L800 400 L0 400 Z" fill="#2A45E0"/>
+              <g class="aurora__vase">
+                <path d="M242 124 C206 118 190 142 196 174 C200 190 212 198 220 196" fill="none" stroke="#2A1B4A" stroke-width="12" stroke-linecap="round"/>
+                <path d="M288 124 C324 118 340 142 334 174 C330 190 318 198 310 196" fill="none" stroke="#2A1B4A" stroke-width="12" stroke-linecap="round"/>
+                <path d="M246 100 C246 140 244 156 218 180 C188 208 176 248 184 284 C190 310 206 330 224 348 L306 348 C324 330 340 310 346 284 C354 248 342 208 312 180 C286 156 284 140 284 100 Z" fill="#2A1B4A"/>
+                <rect x="233" y="86" width="64" height="16" rx="8" fill="#2A1B4A"/>
+                <path d="M186 262 C218 240 250 280 280 260 C304 244 326 254 344 264" fill="none" stroke="#FFD166" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="234" cy="302" r="5" fill="#FFF6E6"/>
+                <circle cx="265" cy="309" r="5" fill="#FFF6E6"/>
+                <circle cx="296" cy="302" r="5" fill="#FFF6E6"/>
+              </g>
+              <path d="M438 70c2.6 15.8 9.4 22.6 25.2 25.2-15.8 2.6-22.6 9.4-25.2 25.2-2.6-15.8-9.4-22.6-25.2-25.2 15.8-2.6 22.6-9.4 25.2-25.2Z" fill="#FFD166"/>
+              <path d="M704 62c2 12.2 7.2 17.4 19.4 19.4-12.2 2-17.4 7.2-19.4 19.4-2-12.2-7.2-17.4-19.4-19.4 12.2-2 17.4-7.2 19.4-19.4Z" fill="#FFD166"/>
+            </svg>
+            <span class="aurora__note" aria-hidden="true">Barro, fogo e tempo. Peças únicas, feitas devagar.</span>
+            <span class="aurora__title" aria-hidden="true">Aurora</span>
+          </button>
+
+          <div class="project__info">
+            <p class="project__kicker"><span class="project__dot project__dot--aurora" aria-hidden="true"></span>Marca autoral</p>
+            <h3 class="project__title" id="aurora-titulo">Ateliê Aurora</h3>
+            <p class="project__summary">Loja e diário digital para uma ceramista que faz peças únicas. Uma vitrine calma, com espaço para o tempo das mãos e para a história de cada queima.</p>
+            <p class="project__role"><strong>O que fiz:</strong> direção de arte, design de interface e front-end criativo.</p>
+            <button class="text-link" type="button" data-open="aurora">Ler estudo de caso <span class="text-link__line" aria-hidden="true"></span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="about" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="wrap about__grid">
+        <div class="about__left">
+          <h2 class="section-title" id="sobre-titulo">Sobre</h2>
+          <div class="about__card" aria-hidden="true">
+            <div class="about__card-top">
+              <svg class="about__card-star"><use href="#i-star"/></svg>
+              <span>Recife, Pernambuco</span>
+            </div>
+            <p class="about__card-name">Rafaela<br>Montenegro</p>
+            <div class="about__card-bottom">
+              <span>Design de interfaces</span>
+              <span>Desenvolvimento criativo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__right">
+          <p class="about__statement">Penso a tela como espaço público: um lugar onde cultura, comércio e convivência podem dividir o mesmo chão.</p>
+          <div class="about__bio">
+            <p>Sou Rafaela Montenegro, designer de interfaces e desenvolvedora criativa independente no Recife. Ajudo instituições culturais e marcas independentes a transformar ideias em experiências digitais com identidade própria, do conceito visual ao código que coloca tudo no ar.</p>
+            <p>Meu trabalho junta pensamento de produto, direção de arte e front-end feito à mão. Gosto de interfaces que têm opinião, mas que antes de tudo sejam fáceis de usar em qualquer tela. Quando não estou desenhando ou programando, estou pelas ruas do Recife atrás de referência, tipografia na parede e sombra boa.</p>
+          </div>
+
+          <h3 class="about__services-title">O que eu faço</h3>
+          <ul class="services">
+            <li class="service">
+              <h4>Direção de arte digital</h4>
+              <p>Do conceito visual à linguagem de movimento, passando por sistemas de cor, tipografia, imagem e tom de voz.</p>
+            </li>
+            <li class="service">
+              <h4>Design de produto</h4>
+              <p>Jornadas, wireframes, protótipos e interfaces que resolvem problemas reais sem abrir mão da graça.</p>
+            </li>
+            <li class="service">
+              <h4>Front-end criativo</h4>
+              <p>HTML, CSS e JavaScript escritos à mão para a interface ficar no ar do jeito que foi desenhada: leve, acessível e viva.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processo -->
+    <section class="process" id="processo" aria-labelledby="processo-titulo">
+      <div class="wrap">
+        <div class="process__head">
+          <h2 class="section-title" id="processo-titulo">Como eu trabalho</h2>
+          <p class="process__lead">Três etapas, sem caixa-preta. Você acompanha cada decisão e participa das escolhas que importam.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num step__num--1" aria-hidden="true">1</span>
+            <div class="step__body">
+              <h3>Escuta</h3>
+              <p>Antes de abrir qualquer ferramenta, entendo o contexto, quem vai usar, o que já existe e o que precisa mudar.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num step__num--2" aria-hidden="true">2</span>
+            <div class="step__body">
+              <h3>Desenho</h3>
+              <p>Traduzo a estratégia em direção de arte, fluxos e protótipos navegáveis. Nessa etapa a ideia já dá para clicar.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num step__num--3" aria-hidden="true">3</span>
+            <div class="step__body">
+              <h3>Código</h3>
+              <p>Escrevo o front-end à mão, com atenção a performance, acessibilidade e ao jeitinho que a interface se move em cada tela.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contact" id="contato" aria-labelledby="contato-titulo">
+      <svg class="contact__burst" aria-hidden="true"><use href="#i-star"/></svg>
+      <div class="wrap contact__inner">
+        <h2 class="contact__title" id="contato-titulo">Bora tirar<br>sua ideia do<br>rascunho?</h2>
+        <div class="contact__row">
+          <p class="contact__copy">Me conta o que você quer colocar no mundo: um site, um produto digital, uma identidade que também se mexe. Respondo em até dois dias úteis.</p>
+          <div class="contact__actions">
+            <a class="btn btn--mail" href="mailto:oi@rafaelamontenegro.com.br">
+              <span>oi@rafaelamontenegro.com.br</span>
+            </a>
+            <div class="contact__copy-row">
+              <button class="copy-btn" type="button" id="copy-email" data-email="oi@rafaelamontenegro.com.br">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                <span>Copiar e-mail</span>
+              </button>
+              <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__top">
+        <a class="brand brand--footer" href="#inicio" aria-label="Rafaela Montenegro, voltar ao início">
+          <svg class="brand__star" aria-hidden="true"><use href="#i-star"/></svg>
+          <span>Rafaela Montenegro</span>
+        </a>
+        <nav class="site-footer__nav" aria-label="Navegação do rodapé">
+          <a href="#projetos">Projetos</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#processo">Como trabalho</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span id="ano">2026</span> Rafaela Montenegro. Feito no Recife, com HTML, CSS e JavaScript.</p>
+        <a class="site-footer__top-link" href="#inicio">Voltar ao topo <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Estudo de caso: Farol -->
+  <dialog class="case case--farol" id="caso-farol" aria-labelledby="caso-farol-titulo">
+    <div class="case__scroll">
+      <div class="case__hero">
+        <button class="case__close" type="button" data-close aria-label="Fechar estudo de caso">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+        <p class="case__kicker">Instituição cultural</p>
+        <h2 class="case__title" id="caso-farol-titulo">Farol</h2>
+        <p class="case__lead">Um centro cultural do Recife ganhou um lugar na tela à altura da sua programação: exposições, shows, visitas e acervo em uma navegação que convida a entrar e ficar.</p>
+      </div>
+      <div class="case__body">
+        <div class="case__cols">
+          <section class="case__block">
+            <h3>O ponto de partida</h3>
+            <p>O Farol tinha uma agenda efervescente, mas o site antigo escondia a programação atrás de arquivos e menus confusos. A missão era transformar a presença digital em uma extensão da experiência de visitar o centro cultural.</p>
+          </section>
+          <section class="case__block">
+            <h3>O que eu fiz</h3>
+            <p>Construí a arquitetura de informação em torno de três perguntas: o que acontece hoje, como chegar e como participar. A direção de arte partiu de um gesto simples, um feixe de luz que atravessa a tela, para dar movimento à marca sem perder clareza.</p>
+            <p>Depois desenhei e programei o front-end com componentes leves, filtros de programação por linguagem e data e um acervo navegável por artistas e exposições.</p>
+          </section>
+        </div>
+        <div class="case__deliverables">
+          <h3>Entregas</h3>
+          <p>Arquitetura de informação, protótipo navegável, sistema visual, design de interface responsivo, front-end em HTML, CSS e JavaScript e guia de uso para a equipe.</p>
+        </div>
+        <div class="case__footer">
+          <button class="btn btn--ink" type="button" data-close>Voltar aos projetos</button>
+          <a class="case__mail" href="mailto:oi@rafaelamontenegro.com.br?subject=Projeto%20parecido%20com%20o%20Farol">Quero algo nessa linha</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Estudo de caso: Mercado Sul -->
+  <dialog class="case case--mercado" id="caso-mercado" aria-labelledby="caso-mercado-titulo">
+    <div class="case__scroll">
+      <div class="case__hero">
+        <button class="case__close" type="button" data-close aria-label="Fechar estudo de caso">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+        <p class="case__kicker">Economia criativa</p>
+        <h2 class="case__title" id="caso-mercado-titulo">Mercado Sul</h2>
+        <p class="case__lead">Identidade e plataforma para uma feira de produtores independentes do Recife. Do letreiro à vitrine digital, tudo pensado para caber na mão de quem compra e de quem vende.</p>
+      </div>
+      <div class="case__body">
+        <div class="case__cols">
+          <section class="case__block">
+            <h3>O ponto de partida</h3>
+            <p>O Mercado Sul reúne produtores de comida, artesanato e moda em uma feira semanal. O desafio era criar uma marca popular sem ser genérica e uma vitrine digital simples o bastante para ser atualizada por quem nunca mexeu com painel de administração.</p>
+          </section>
+          <section class="case__block">
+            <h3>O que eu fiz</h3>
+            <p>Comecei pelas feiras: cartazes, placas e etiquetas. A identidade nasceu das lonas listradas das barracas e das etiquetas de preço escritas à mão, organizadas em um sistema de cores quentes e tipografia generosa.</p>
+            <p>No digital, cada produtor ganhou uma página direta, com catálogo, história e contato por mensagem. O catálogo é alimentado por uma planilha simples, que qualquer pessoa da equipe consegue editar.</p>
+          </section>
+        </div>
+        <div class="case__deliverables">
+          <h3>Entregas</h3>
+          <p>Identidade visual, sistema de aplicações para feira e redes sociais, catálogo digital, design de interface, front-end estático e manual de edição.</p>
+        </div>
+        <div class="case__footer">
+          <button class="btn btn--ink" type="button" data-close>Voltar aos projetos</button>
+          <a class="case__mail" href="mailto:oi@rafaelamontenegro.com.br?subject=Projeto%20parecido%20com%20o%20Mercado%20Sul">Quero algo nessa linha</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Estudo de caso: Ateliê Aurora -->
+  <dialog class="case case--aurora" id="caso-aurora" aria-labelledby="caso-aurora-titulo">
+    <div class="case__scroll">
+      <div class="case__hero">
+        <button class="case__close" type="button" data-close aria-label="Fechar estudo de caso">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+        <p class="case__kicker">Marca autoral</p>
+        <h2 class="case__title" id="caso-aurora-titulo">Ateliê Aurora</h2>
+        <p class="case__lead">Loja e diário digital para uma ceramista que faz peças únicas. Uma vitrine calma, com espaço para o tempo das mãos e para a história de cada queima.</p>
+      </div>
+      <div class="case__body">
+        <div class="case__cols">
+          <section class="case__block">
+            <h3>O ponto de partida</h3>
+            <p>O Ateliê Aurora vende peças que levam semanas para nascer. O site precisava desacelerar o ritmo da compra online e contar o processo de cada coleção, sem transformar o trabalho manual em mais um item de catálogo.</p>
+          </section>
+          <section class="case__block">
+            <h3>O que eu fiz</h3>
+            <p>O ponto de partida foi o nascer do sol: uma linha de horizonte que atravessa as páginas e muda de cor conforme a coleção. Cada peça ganhou uma ficha própria, com medidas, cuidados e o relato da queima.</p>
+            <p>As fotos ficam em primeiro plano, o texto aparece no ritmo certo e o pedido acontece por uma conversa direta, do jeito que a ceramista já trabalhava. A agenda de oficinas segue a mesma lógica: consulta rápida e reserva sem atrito.</p>
+          </section>
+        </div>
+        <div class="case__deliverables">
+          <h3>Entregas</h3>
+          <p>Direção de arte, design de interface, catálogo de peças, agenda de oficinas, front-end responsivo e sistema de pedidos por mensagem.</p>
+        </div>
+        <div class="case__footer">
+          <button class="btn btn--ink" type="button" data-close>Voltar aos projetos</button>
+          <a class="case__mail" href="mailto:oi@rafaelamontenegro.com.br?subject=Projeto%20parecido%20com%20o%20Ateli%C3%AA%20Aurora">Quero algo nessa linha</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="poster-hint" id="poster-hint" aria-hidden="true"><span class="poster-hint__inner">Ver estudo de caso</span></div>
+</body>
+</html>

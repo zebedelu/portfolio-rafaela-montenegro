@@ -1,0 +1,693 @@
+<!doctype html>
+<!-- Portfólio de Rafaela Montenegro. Interface refinada com o método unslop, de Damir Sokolovsky (@heydamir), CC BY 4.0. -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rafaela Montenegro · Design de interfaces e desenvolvimento criativo</title>
+    <meta
+      name="description"
+      content="Portfólio de Rafaela Montenegro, designer de interfaces e desenvolvedora criativa independente no Recife. Direção de arte digital, design de produto e front-end criativo para instituições culturais e marcas independentes."
+    />
+    <meta name="theme-color" content="#f4efe5" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Rafaela Montenegro · Design de interfaces e desenvolvimento criativo" />
+    <meta
+      property="og:description"
+      content="Direção de arte digital, design de produto e front-end criativo para instituições culturais e marcas independentes. Do Recife."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header" id="topo">
+      <div class="container header-inner">
+        <a class="brand" href="#topo" aria-label="Rafaela Montenegro, início">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <rect width="32" height="32" rx="8" fill="#1e46c8" />
+            <path d="M6 14c3.3-3.2 6.7-3.2 10 0s6.7 3.2 10 0" fill="none" stroke="#f4efe5" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M6 21.5c3.3-3.2 6.7-3.2 10 0s6.7 3.2 10 0" fill="none" stroke="#f4efe5" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="23" cy="8.5" r="2.3" fill="#e26748" />
+          </svg>
+          <span class="brand-name">Rafaela Montenegro</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#trabalho">Trabalho</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <a class="header-cta" href="#contato">
+          Começar um projeto
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16" /><path d="M4 16h16" /></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="menu-mobile">
+        <nav class="mobile-nav" aria-label="Navegação móvel">
+          <a href="#trabalho">Trabalho</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="btn btn--primary mobile-cta" href="#contato">
+          Começar um projeto
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow reveal" style="--i: 0">
+              <span class="hero-coord">Recife, PE</span>
+              <span class="hero-coord-sep" aria-hidden="true"></span>
+              <span class="hero-coord">8°03′S 34°52′O</span>
+            </p>
+            <h1 id="hero-title" class="reveal" style="--i: 1">Desenho e construo interfaces para quem move a cultura.</h1>
+            <p class="hero-lede reveal" style="--i: 2">
+              Designer de interfaces e desenvolvedora criativa independente no Recife. Crio direção de arte digital, design de produto e front-end criativo para instituições culturais e marcas independentes.
+            </p>
+            <div class="hero-actions reveal" style="--i: 3">
+              <a class="btn btn--primary" href="#trabalho">
+                Ver projetos
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg>
+              </a>
+              <a class="btn btn--secondary" href="#contato">
+                Falar sobre um projeto
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-art reveal" style="--i: 4">
+            <div class="hero-art__top">
+              <span class="mono">Painel da maré</span>
+              <span class="mono">Estudo generativo 01</span>
+            </div>
+            <div class="tile-frame">
+              <div
+                class="tile-board"
+                id="tile-board"
+                role="img"
+                aria-label="Painel de azulejos generativos em azul cobalto, creme, coral e amarelo, atravessado por uma faixa ondulada."
+              >
+                <noscript>
+                  <span class="tile-fallback">Ative o JavaScript para ver o painel generativo.</span>
+                </noscript>
+              </div>
+            </div>
+            <div class="hero-art__foot">
+              <p class="hero-art__meta">
+                <span class="mono">Composição <span id="composition-number">01</span></span>
+                <span class="hero-art__hint">Passe o cursor para girar as peças</span>
+              </p>
+              <button class="recompose-btn" id="recompose" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22" />
+                  <path d="m18 2 4 4-4 4" />
+                  <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2" />
+                  <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8" />
+                  <path d="m18 14 4 4-4 4" />
+                </svg>
+                Recompor
+              </button>
+            </div>
+            <p class="sr-only" id="tile-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trabalho selecionado -->
+      <section class="work" id="trabalho" aria-labelledby="work-title">
+        <div class="container">
+          <header class="section-head section-head--split">
+            <div>
+              <p class="section-label">
+                <svg class="wave-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                  <path d="M2 9c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                  <path d="M2 15c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                  <circle cx="15" cy="4" r="2" />
+                </svg>
+                Trabalho selecionado
+              </p>
+              <h2 id="work-title">Três projetos, três identidades.</h2>
+            </div>
+            <p class="section-intro">
+              Cada projeto pediu um vocabulário próprio. Em comum, o cuidado de ouvir primeiro e só então desenhar.
+            </p>
+          </header>
+
+          <div class="work-list">
+            <!-- Farol -->
+            <article class="project project--featured" aria-labelledby="project-farol-title">
+              <div
+                class="project-cover cover-farol"
+                role="img"
+                aria-label="Capa do projeto Farol: ilustração de um farol em uma costa noturna, com um feixe de luz amarela atravessando o mar em azul."
+              >
+                <svg class="cover-art" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                  <rect width="800" height="500" fill="#10243a" />
+                  <g fill="#f4efe5" opacity=".55">
+                    <circle cx="112" cy="62" r="2.4" />
+                    <circle cx="332" cy="46" r="2" />
+                    <circle cx="432" cy="84" r="1.8" />
+                    <circle cx="86" cy="150" r="1.8" />
+                    <circle cx="520" cy="106" r="2.2" />
+                    <circle cx="700" cy="66" r="2" />
+                    <circle cx="748" cy="152" r="1.8" />
+                    <circle cx="160" cy="112" r="1.6" />
+                  </g>
+                  <circle cx="330" cy="242" r="88" fill="#f4efe5" />
+                  <polygon points="622,154 0,186 0,344" fill="#f0b63f" opacity=".88" />
+                  <polygon points="638,154 800,188 800,292" fill="#f0b63f" opacity=".5" />
+                  <circle cx="630" cy="152" r="74" fill="none" stroke="#f0b63f" stroke-width="2" opacity=".35" />
+                  <rect y="390" width="800" height="110" fill="#1e46c8" />
+                  <rect y="452" width="800" height="48" fill="#1737a6" />
+                  <g fill="none" stroke="#f4efe5" stroke-width="2.5" stroke-linecap="round" opacity=".55">
+                    <path d="M0 418c40-10 80-10 120 0s80 10 120 0 80-10 120 0 80 10 120 0 80-10 120 0 80 10 120 0 80-10 80 0" />
+                    <path d="M0 446c40-10 80-10 120 0s80 10 120 0 80-10 120 0 80 10 120 0 80-10 120 0 80 10 120 0 80-10 80 0" />
+                    <path d="M0 476c40-10 80-10 120 0s80 10 120 0 80-10 120 0 80 10 120 0 80-10 120 0 80 10 120 0 80-10 80 0" />
+                  </g>
+                  <path d="M520 444c22-36 64-46 98-42 40 4 66 20 96 42z" fill="#091827" />
+                  <path d="M566 428c14-18 36-24 58-22 16 2 28 8 40 18z" fill="#132b44" />
+                  <clipPath id="farol-tower"><path d="M607 402 657 402 642 180 622 180Z" /></clipPath>
+                  <g clip-path="url(#farol-tower)">
+                    <rect x="600" y="176" width="64" height="230" fill="#f4efe5" />
+                    <rect x="600" y="252" width="64" height="34" fill="#e26748" />
+                    <rect x="600" y="322" width="64" height="30" fill="#e26748" />
+                  </g>
+                  <g fill="#10243a">
+                    <circle cx="630" cy="222" r="5" />
+                    <circle cx="630" cy="288" r="5" />
+                    <circle cx="630" cy="348" r="5" />
+                  </g>
+                  <rect x="612" y="168" width="36" height="14" rx="2" fill="#10243a" stroke="#f4efe5" stroke-width="4" />
+                  <rect x="618" y="136" width="24" height="32" fill="#f0b63f" />
+                  <path d="M630 136V172M624 136V168M636 136V168" fill="none" stroke="#10243a" stroke-width="2.5" />
+                  <path d="M611 136 649 136 630 112Z" fill="#e26748" />
+                  <path d="M630 112V99" fill="none" stroke="#f4efe5" stroke-width="3" stroke-linecap="round" />
+                  <circle cx="630" cy="96" r="3.5" fill="#f0b63f" />
+                  <rect x="607" y="398" width="50" height="6" fill="#0c1d2f" />
+                </svg>
+                <span class="cover-type" aria-hidden="true">
+                  <span class="cover-kicker">Instituição cultural</span>
+                  <span class="cover-title">Farol</span>
+                </span>
+              </div>
+
+              <div class="project-info">
+                <p class="project-meta"><span class="mono">01</span><span class="meta-sep" aria-hidden="true"></span><span class="mono">Instituição cultural</span></p>
+                <h3 id="project-farol-title">Farol</h3>
+                <p class="project-desc">
+                  Identidade digital e site para uma casa de cultura. A programação, o acervo e as visitas se organizam em torno de um fio de luz que atravessa a navegação.
+                </p>
+                <p class="project-scope"><span class="nowrap">Direção de arte ·</span> <span class="nowrap">Design de interface ·</span> <span class="nowrap">Front-end</span></p>
+                <button class="project-link" type="button" data-case-open="caso-farol" aria-haspopup="dialog">
+                  Ver estudo de caso
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+                </button>
+              </div>
+            </article>
+
+            <div class="project-grid">
+              <!-- Mercado Sul -->
+              <article class="project project--half" aria-labelledby="project-mercado-title">
+                <div
+                  class="project-cover cover-mercado"
+                  role="img"
+                  aria-label="Capa do projeto Mercado Sul: ilustração de uma banca de mercado com toldo listrado, arco verde e caixotes de frutas sobre fundo amarelo."
+                >
+                  <svg class="cover-art" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                    <rect width="640" height="480" fill="#e9b84d" />
+                    <path d="M342 450V234A136 136 0 0 1 614 234V450Z" fill="#173f35" />
+                    <circle cx="478" cy="156" r="18" fill="#e9b84d" />
+                    <rect x="342" y="418" width="272" height="32" fill="#0f332b" />
+                    <g>
+                      <path d="M318 196h40v36a20 20 0 0 1-40 0Z" fill="#f4efe5" />
+                      <path d="M398 196h40v36a20 20 0 0 1-40 0Z" fill="#f4efe5" />
+                      <path d="M478 196h40v36a20 20 0 0 1-40 0Z" fill="#f4efe5" />
+                      <path d="M558 196h40v36a20 20 0 0 1-40 0Z" fill="#f4efe5" />
+                      <path d="M358 196h40v36a20 20 0 0 1-40 0Z" fill="#d4623f" />
+                      <path d="M438 196h40v36a20 20 0 0 1-40 0Z" fill="#d4623f" />
+                      <path d="M518 196h40v36a20 20 0 0 1-40 0Z" fill="#d4623f" />
+                      <path d="M598 196h40v36a20 20 0 0 1-40 0Z" fill="#d4623f" />
+                      <rect x="310" y="188" width="336" height="10" rx="5" fill="#173f35" />
+                    </g>
+                    <g>
+                      <circle cx="390" cy="342" r="12" fill="#e26748" />
+                      <circle cx="408" cy="334" r="14" fill="#f0b63f" />
+                      <circle cx="424" cy="344" r="11" fill="#e26748" />
+                      <path d="M404 320c4-9 13-11 19-7-2 8-10 12-19 7Z" fill="#a9c48b" />
+                      <rect x="372" y="356" width="66" height="62" rx="4" fill="#e9b84d" />
+                      <path d="M372 377h66M372 398h66" fill="none" stroke="#173f35" stroke-width="4" opacity=".8" />
+                    </g>
+                    <g>
+                      <circle cx="466" cy="324" r="13" fill="#e26748" />
+                      <circle cx="486" cy="316" r="15" fill="#d4623f" />
+                      <circle cx="506" cy="326" r="12" fill="#f0b63f" />
+                      <path d="M482 304c5-9 14-10 20-6-3 8-11 11-20 6Z" fill="#a9c48b" />
+                      <rect x="448" y="342" width="76" height="76" rx="4" fill="#f4efe5" />
+                      <path d="M448 366h76M448 392h76" fill="none" stroke="#173f35" stroke-width="4" opacity=".8" />
+                    </g>
+                    <g>
+                      <circle cx="552" cy="343" r="12" fill="#f4efe5" />
+                      <circle cx="570" cy="336" r="14" fill="#e9b84d" />
+                      <circle cx="584" cy="346" r="10" fill="#f4efe5" />
+                      <rect x="534" y="358" width="60" height="60" rx="4" fill="#d4623f" />
+                      <path d="M534 378h60M534 398h60" fill="none" stroke="#173f35" stroke-width="4" opacity=".8" />
+                    </g>
+                  </svg>
+                  <span class="cover-type" aria-hidden="true">
+                    <span class="cover-kicker">Economia local</span>
+                    <span class="cover-title">Mercado<br />Sul</span>
+                  </span>
+                </div>
+
+                <div class="project-info">
+                  <p class="project-meta"><span class="mono">02</span><span class="meta-sep" aria-hidden="true"></span><span class="mono">Economia local</span></p>
+                  <h3 id="project-mercado-title">Mercado Sul</h3>
+                  <p class="project-desc">
+                    Um mercado de bairro ganhou endereço digital: vitrine para produtores, agenda de feiras e um jeito simples de comprar de quem está perto.
+                  </p>
+                  <p class="project-scope"><span class="nowrap">Identidade digital ·</span> <span class="nowrap">Produto ·</span> <span class="nowrap">Front-end</span></p>
+                  <button class="project-link" type="button" data-case-open="caso-mercado" aria-haspopup="dialog">
+                    Ver estudo de caso
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- Ateliê Aurora -->
+              <article class="project project--half project--offset" aria-labelledby="project-aurora-title">
+                <div
+                  class="project-cover cover-aurora"
+                  role="img"
+                  aria-label="Capa do projeto Ateliê Aurora: ilustração de vasos de cerâmica em primeiro plano diante de um sol em arcos concêntricos, dentro de um arco vinho sobre fundo pêssego."
+                >
+                  <svg class="cover-art" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                    <rect width="640" height="480" fill="#ecd8c8" />
+                    <clipPath id="aurora-arch"><path d="M352 456V214A131 131 0 0 1 614 214V456Z" /></clipPath>
+                    <g clip-path="url(#aurora-arch)">
+                      <rect x="340" y="70" width="290" height="386" fill="#3a2432" />
+                      <circle cx="483" cy="408" r="150" fill="#d96b4f" />
+                      <circle cx="483" cy="408" r="118" fill="#e9a07f" />
+                      <circle cx="483" cy="408" r="86" fill="#f0b966" />
+                      <circle cx="483" cy="408" r="54" fill="#f7e8d4" />
+                      <circle cx="483" cy="408" r="24" fill="#d96b4f" />
+                      <rect x="340" y="408" width="290" height="48" fill="#2a1824" />
+                    </g>
+                    <g fill="#3a2432">
+                      <path d="M310 270C306 240 294 214 274 192" fill="none" stroke="#3a2432" stroke-width="5" stroke-linecap="round" />
+                      <path d="M310 270C318 248 328 232 342 222" fill="none" stroke="#3a2432" stroke-width="5" stroke-linecap="round" />
+                      <path d="M298 242C288 230 272 224 256 228C264 242 280 248 298 242Z" />
+                      <path d="M288 208C286 192 274 178 258 172C260 188 272 202 288 208Z" />
+                      <path d="M306 228C312 212 324 202 340 198C336 214 324 226 306 228Z" />
+                      <path d="M280 196C278 180 268 166 252 160C254 176 264 190 280 196Z" />
+                    </g>
+                    <clipPath id="aurora-vase-a"><path d="M282 456C266 420 270 372 290 352C298 344 298 330 298 298V272H322V298C322 330 322 344 330 352C350 372 354 420 338 456Z" /></clipPath>
+                    <path d="M282 456C266 420 270 372 290 352C298 344 298 330 298 298V272H322V298C322 330 322 344 330 352C350 372 354 420 338 456Z" fill="#3a2432" />
+                    <g clip-path="url(#aurora-vase-a)">
+                      <rect x="256" y="397" width="110" height="14" fill="#f7e8d4" />
+                      <rect x="256" y="418" width="110" height="5" fill="#f0b966" />
+                    </g>
+                    <rect x="294" y="264" width="32" height="10" rx="5" fill="#3a2432" />
+                    <clipPath id="aurora-vase-b"><path d="M466 456C450 418 460 378 488 366C495 361 494 346 494 328H522C522 346 521 361 528 366C556 378 566 418 550 456Z" /></clipPath>
+                    <path d="M466 456C450 418 460 378 488 366C495 361 494 346 494 328H522C522 346 521 361 528 366C556 378 566 418 550 456Z" fill="#f7e8d4" />
+                    <g clip-path="url(#aurora-vase-b)">
+                      <rect x="444" y="402" width="128" height="12" fill="#d96b4f" />
+                      <rect x="444" y="422" width="128" height="5" fill="#f0b966" />
+                    </g>
+                    <rect x="490" y="320" width="36" height="10" rx="5" fill="#f7e8d4" />
+                    <path d="M360 456C360 434 378 420 404 420C430 420 448 434 448 456Z" fill="#d96b4f" />
+                    <rect x="356" y="413" width="96" height="10" rx="5" fill="#f7e8d4" />
+                  </svg>
+                  <span class="cover-type" aria-hidden="true">
+                    <span class="cover-kicker">Marca independente</span>
+                    <span class="cover-title">Ateliê<br />Aurora</span>
+                  </span>
+                </div>
+
+                <div class="project-info">
+                  <p class="project-meta"><span class="mono">03</span><span class="meta-sep" aria-hidden="true"></span><span class="mono">Marca independente</span></p>
+                  <h3 id="project-aurora-title">Ateliê Aurora</h3>
+                  <p class="project-desc">
+                    Vitrine calma para peças feitas à mão. O ritmo da página acompanha o gesto do ateliê: devagar, com espaço para olhar cada objeto.
+                  </p>
+                  <p class="project-scope"><span class="nowrap">Direção de arte ·</span> <span class="nowrap">E-commerce ·</span> <span class="nowrap">Front-end</span></p>
+                  <button class="project-link" type="button" data-case-open="caso-aurora" aria-haspopup="dialog">
+                    Ver estudo de caso
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Serviços -->
+      <section class="services" id="servicos" aria-labelledby="services-title">
+        <div class="container">
+          <header class="section-head section-head--split">
+            <div>
+              <p class="section-label">
+                <svg class="wave-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                  <path d="M2 9c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                  <path d="M2 15c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                  <circle cx="15" cy="4" r="2" />
+                </svg>
+                O que eu faço
+              </p>
+              <h2 id="services-title">Da primeira conversa ao último detalhe.</h2>
+            </div>
+            <p class="section-intro">
+              Trabalho em três frentes que se conectam. Dependendo do projeto, começo por uma delas ou conduzo o caminho inteiro.
+            </p>
+          </header>
+
+          <ol class="service-list">
+            <li class="service-row">
+              <span class="service-num mono" aria-hidden="true">01</span>
+              <div class="service-main">
+                <h3>Direção de arte digital</h3>
+                <p>O conceito visual do projeto nasce antes da primeira tela. Defino repertório, paleta, tipografia e movimento para que tudo fale a mesma língua.</p>
+              </div>
+              <ul class="service-items" aria-label="Entregas de direção de arte digital">
+                <li>Conceito visual</li>
+                <li>Sistemas de identidade</li>
+                <li>Direção de movimento</li>
+                <li>Artes para campanha</li>
+              </ul>
+            </li>
+            <li class="service-row">
+              <span class="service-num mono" aria-hidden="true">02</span>
+              <div class="service-main">
+                <h3>Design de produto</h3>
+                <p>Organizo conteúdo e fluxos para que cada tela faça sentido para quem usa e para quem mantém o projeto no ar.</p>
+              </div>
+              <ul class="service-items" aria-label="Entregas de design de produto">
+                <li>Arquitetura da informação</li>
+                <li>Fluxos e wireframes</li>
+                <li>Protótipos navegáveis</li>
+                <li>Sistemas de componentes</li>
+              </ul>
+            </li>
+            <li class="service-row">
+              <span class="service-num mono" aria-hidden="true">03</span>
+              <div class="service-main">
+                <h3>Front-end criativo</h3>
+                <p>Levo o desenho para o navegador com HTML, CSS e JavaScript escritos à mão, com atenção a desempenho, acessibilidade e aos detalhes de movimento e resposta.</p>
+              </div>
+              <ul class="service-items" aria-label="Entregas de front-end criativo">
+                <li>Sites e experiências</li>
+                <li>Animações e interações</li>
+                <li>Componentes sob medida</li>
+                <li>Acessibilidade e desempenho</li>
+              </ul>
+            </li>
+          </ol>
+
+          <div class="process" aria-labelledby="process-title">
+            <h3 id="process-title" class="process-title">Como um projeto acontece</h3>
+            <ol class="process-grid">
+              <li>
+                <span class="mono">01</span>
+                <h4>Escuta</h4>
+                <p>Entendo o contexto, as pessoas e o que já existe antes de propor qualquer tela.</p>
+              </li>
+              <li>
+                <span class="mono">02</span>
+                <h4>Direção</h4>
+                <p>Encontro a ideia central e traduzo em repertório visual, tom e sistema.</p>
+              </li>
+              <li>
+                <span class="mono">03</span>
+                <h4>Protótipo</h4>
+                <p>Desenho e testo em telas de verdade, com conteúdo real, cedo.</p>
+              </li>
+              <li>
+                <span class="mono">04</span>
+                <h4>Código</h4>
+                <p>Construo o front-end com atenção a ritmo, movimento e acessibilidade.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sobre -->
+      <section class="about" id="sobre" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-head">
+            <p class="section-label">
+              <svg class="wave-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                <path d="M2 9c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                <path d="M2 15c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                <circle cx="15" cy="4" r="2" />
+              </svg>
+              Sobre
+            </p>
+            <h2 id="about-title">Design e código no mesmo par de mãos.</h2>
+            <p class="about-place">
+              <span class="mono">Recife, Pernambuco</span>
+              <span class="mono">8°03′S 34°52′O</span>
+            </p>
+          </div>
+
+          <div class="about-body">
+            <p class="about-lead">
+              Sou Rafaela Montenegro, designer de interfaces e desenvolvedora criativa independente no Recife. Trabalho com instituições culturais e marcas independentes que precisam de uma presença digital com ideia e identidade.
+            </p>
+            <p>
+              Meu trabalho passa pela direção de arte, pelo desenho de produto e pelo front-end. Gosto de começar pela escuta: entender quem o projeto quer alcançar, o que já existe e qual história ainda não foi contada. Dali saem o sistema visual, as telas e o código.
+            </p>
+            <p>
+              Atendo projetos do começo ao fim, sozinha ou em parceria com equipes. Quando o assunto pede outra especialidade, chamo gente de confiança para sentar à mesa.
+            </p>
+            <dl class="about-facts">
+              <div>
+                <dt class="mono">Com quem</dt>
+                <dd>Instituições culturais, coletivos, marcas independentes e projetos que nascem perto.</dd>
+              </div>
+              <div>
+                <dt class="mono">Onde</dt>
+                <dd>Recife, Pernambuco. Encontros presenciais e trabalho a distância.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section class="contact" id="contato" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-copy">
+              <p class="section-label section-label--dark">
+                <svg class="wave-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                  <path d="M2 9c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                  <path d="M2 15c2.7-2.6 5.3-2.6 8 0s5.3 2.6 8 0" />
+                  <circle cx="15" cy="4" r="2" />
+                </svg>
+                Contato
+              </p>
+              <h2 id="contact-title">Tem um projeto que precisa de forma e de código?</h2>
+            </div>
+
+            <div class="contact-body">
+              <p class="contact-lede">
+                Me conte o contexto, o que já existe e o que você imagina para frente. A conversa começa por e-mail.
+              </p>
+              <a class="btn btn--light" href="mailto:contato@rafaelamontenegro.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                Me escreva
+              </a>
+              <!-- Troque o e-mail e o Instagram abaixo pelos contatos reais de Rafaela. -->
+              <ul class="contact-links">
+                <li>
+                  <span class="mono">E-mail</span>
+                  <a href="mailto:contato@rafaelamontenegro.com">contato@rafaelamontenegro.com</a>
+                </li>
+                <li>
+                  <span class="mono">Instagram</span>
+                  <a href="https://www.instagram.com/rafaelamontenegro/" target="_blank" rel="noopener noreferrer">@rafaelamontenegro</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <footer class="site-footer">
+            <div class="footer-brand">
+              <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                <rect width="32" height="32" rx="8" fill="#1e46c8" />
+                <path d="M6 14c3.3-3.2 6.7-3.2 10 0s6.7 3.2 10 0" fill="none" stroke="#f4efe5" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M6 21.5c3.3-3.2 6.7-3.2 10 0s6.7 3.2 10 0" fill="none" stroke="#f4efe5" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="23" cy="8.5" r="2.3" fill="#e26748" />
+              </svg>
+              <div>
+                <p class="footer-name">Rafaela Montenegro</p>
+                <p class="footer-role">Direção de arte, design de produto e front-end criativo</p>
+              </div>
+            </div>
+            <div class="footer-meta">
+              <p class="mono">© 2026 Rafaela Montenegro</p>
+              <p class="mono">Recife, PE <span aria-hidden="true">·</span> <span id="local-time">horário local</span></p>
+              <a class="footer-top" href="#topo">
+                Voltar ao topo
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5" /><path d="m5 12 7-7 7 7" /></svg>
+              </a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- Estudos de caso -->
+    <dialog class="case-dialog" id="caso-farol" aria-labelledby="caso-farol-title">
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar estudo de caso">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+      </button>
+      <article class="case-dialog__inner">
+        <header class="case-hero case-hero--farol">
+          <p class="case-kicker">Estudo 01 · Instituição cultural</p>
+          <h2 id="caso-farol-title">Farol</h2>
+          <p class="case-scope"><span class="nowrap">Direção de arte ·</span> <span class="nowrap">Design de interface ·</span> <span class="nowrap">Front-end</span></p>
+        </header>
+        <div class="case-body">
+          <p class="case-lede">
+            Um sistema digital para uma casa de cultura que precisava se apresentar com a mesma clareza da sua programação.
+          </p>
+          <div class="case-columns">
+            <section aria-labelledby="farol-ideia">
+              <h3 class="case-label" id="farol-ideia">A ideia</h3>
+              <p>
+                Peguei o fio de luz como motivo central. Ele vira linha, hierarquia e navegação: mostra onde o visitante está, o que acontece agora e o que vem depois. A paleta noturna dá palco à programação sem competir com ela.
+              </p>
+            </section>
+            <section aria-labelledby="farol-fiz">
+              <h3 class="case-label" id="farol-fiz">O que fiz</h3>
+              <ul class="case-list">
+                <li>Direção de arte digital e sistema visual</li>
+                <li>Arquitetura da informação e design de interface</li>
+                <li>Front-end responsivo com componentes reutilizáveis</li>
+              </ul>
+            </section>
+          </div>
+          <div class="case-deliverables">
+            <span class="case-label">Entregas</span>
+            <p>Identidade digital, site institucional, agenda cultural e componentes de interface.</p>
+          </div>
+          <div class="case-actions">
+            <button class="btn btn--secondary" type="button" data-dialog-close>Fechar estudo</button>
+          </div>
+        </div>
+      </article>
+    </dialog>
+
+    <dialog class="case-dialog" id="caso-mercado" aria-labelledby="caso-mercado-title">
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar estudo de caso">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+      </button>
+      <article class="case-dialog__inner">
+        <header class="case-hero case-hero--mercado">
+          <p class="case-kicker">Estudo 02 · Economia local</p>
+          <h2 id="caso-mercado-title">Mercado Sul</h2>
+          <p class="case-scope"><span class="nowrap">Identidade digital ·</span> <span class="nowrap">Produto ·</span> <span class="nowrap">Front-end</span></p>
+        </header>
+        <div class="case-body">
+          <p class="case-lede">
+            Uma vitrine digital para um mercado de bairro, feita para caber no celular e valorizar quem produz perto.
+          </p>
+          <div class="case-columns">
+            <section aria-labelledby="mercado-ideia">
+              <h3 class="case-label" id="mercado-ideia">A ideia</h3>
+              <p>
+                Parti das faixas de toldo e das bancas como linguagem visual. A navegação segue o ritmo de uma feira: primeiro os produtores, depois os produtos, por fim a agenda e os endereços. Cada categoria tem cor e ritmo próprios, dentro de uma mesma estrutura.
+              </p>
+            </section>
+            <section aria-labelledby="mercado-fiz">
+              <h3 class="case-label" id="mercado-fiz">O que fiz</h3>
+              <ul class="case-list">
+                <li>Identidade digital e direção de arte</li>
+                <li>Design de produto para catálogo e agenda</li>
+                <li>Front-end com filtros simples e leitura confortável no celular</li>
+              </ul>
+            </section>
+          </div>
+          <div class="case-deliverables">
+            <span class="case-label">Entregas</span>
+            <p>Marca digital, catálogo de produtores, agenda de feiras e página de visitação.</p>
+          </div>
+          <div class="case-actions">
+            <button class="btn btn--secondary" type="button" data-dialog-close>Fechar estudo</button>
+          </div>
+        </div>
+      </article>
+    </dialog>
+
+    <dialog class="case-dialog" id="caso-aurora" aria-labelledby="caso-aurora-title">
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar estudo de caso">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+      </button>
+      <article class="case-dialog__inner">
+        <header class="case-hero case-hero--aurora">
+          <p class="case-kicker">Estudo 03 · Marca independente</p>
+          <h2 id="caso-aurora-title">Ateliê Aurora</h2>
+          <p class="case-scope"><span class="nowrap">Direção de arte ·</span> <span class="nowrap">E-commerce ·</span> <span class="nowrap">Front-end</span></p>
+        </header>
+        <div class="case-body">
+          <p class="case-lede">
+            Uma loja digital silenciosa para objetos feitos à mão, com espaço para o olhar demorar.
+          </p>
+          <div class="case-columns">
+            <section aria-labelledby="aurora-ideia">
+              <h3 class="case-label" id="aurora-ideia">A ideia</h3>
+              <p>
+                O desenho da página segue o tempo do ateliê. Fundos claros, tipografia grande e imagens generosas deixam cada peça respirar; o processo de compra aparece só quando é necessário. As formas das embalagens viraram componentes da interface.
+              </p>
+            </section>
+            <section aria-labelledby="aurora-fiz">
+              <h3 class="case-label" id="aurora-fiz">O que fiz</h3>
+              <ul class="case-list">
+                <li>Direção de arte e identidade digital</li>
+                <li>Design de e-commerce e jornada de compra</li>
+                <li>Front-end e microinterações de produto</li>
+              </ul>
+            </section>
+          </div>
+          <div class="case-deliverables">
+            <span class="case-label">Entregas</span>
+            <p>Vitrine digital, catálogo de coleções, página de ateliê e componentes de loja.</p>
+          </div>
+          <div class="case-actions">
+            <button class="btn btn--secondary" type="button" data-dialog-close>Fechar estudo</button>
+          </div>
+        </div>
+      </article>
+    </dialog>
+  </body>
+</html>
